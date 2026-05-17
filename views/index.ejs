@@ -1,0 +1,633 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<!-- Decorative Glowing Background Blobs -->
+<div class="glow-blob glow-blob-1"></div>
+<div class="glow-blob glow-blob-2"></div>
+<div class="glow-blob glow-blob-3"></div>
+
+<!-- Hero Area -->
+<section class="hero-section" id="hero">
+  <div class="hero-grid container">
+    <div class="hero-content">
+      <div class="badge-wrapper">
+        <span class="hero-badge">🚀 Elite PG Console 2026</span>
+      </div>
+      <h1 class="hero-title">
+        The Property Console <br>
+        <span class="text-gradient">Designed for Elite</span> <br>
+        PG & Hostel Operators
+      </h1>
+      <p class="hero-description">
+        Ditch the paper friction. EasyPG brings gorgeous dark-mode analytics, dynamic student lifecycle rosters, daily staff attendance registries, and automated payroll wizardry into one blazing-fast workspace.
+      </p>
+      
+      <div class="hero-metrics">
+        <div class="metric-item">
+          <span class="metric-value">16ms</span>
+          <span class="metric-label">Fluid Frame Rate</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <span class="metric-value">3.5s</span>
+          <span class="metric-label">Safety Escape Hatch</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <span class="metric-value">Zero</span>
+          <span class="metric-label">Aadhar Upload Bloat</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Fast Registration Card -->
+    <div class="hero-form-wrapper">
+      <div class="glass-card hero-form-card">
+        <div class="card-glow"></div>
+        <h3 class="form-card-title">Secure Priority Access</h3>
+        <p class="form-card-subtitle">Join the exclusive queue for the next launch window.</p>
+        
+        <form class="waitlist-form" id="waitlist-form-hero">
+          <div class="form-group">
+            <label for="hero-name" class="form-label">Full Name</label>
+            <input type="text" id="hero-name" name="name" class="form-input" placeholder="e.g. Ramanjot Singh" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="hero-email" class="form-label">Work Email</label>
+            <input type="email" id="hero-email" name="email" class="form-input" placeholder="e.g. operator@easypg.in" required>
+          </div>
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="hero-phone" class="form-label">Phone Number</label>
+              <input type="tel" id="hero-phone" name="phone" class="form-input" placeholder="+91 XXXXX XXXXX">
+            </div>
+            
+            <div class="form-group">
+              <label for="hero-count" class="form-label">PG Properties</label>
+              <select id="hero-count" name="propertyCount" class="form-input select-input">
+                <option value="1">1 Property</option>
+                <option value="2-5">2 - 5 Properties</option>
+                <option value="6-10">6 - 10 Properties</option>
+                <option value="10+">10+ Properties</option>
+              </select>
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-block btn-glow submit-btn">
+            <span>Secure My Console Spot</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </button>
+        </form>
+
+        <!-- Form Success State (Hidden initially) -->
+        <div class="form-success-state" id="hero-success-state">
+          <div class="success-icon-wrapper">
+            <svg class="success-check-svg" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+              <circle class="success-circle" cx="26" cy="26" r="25" fill="none"/>
+              <path class="success-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+            </svg>
+          </div>
+          <h4>You're In the Queue!</h4>
+          <p id="hero-success-msg">Your elite console allocation is pending notification. Early access invitation details have been dispatched to your email.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Brand Social Proof Band -->
+<section class="social-proof-bar">
+  <div class="container proof-flex">
+    <span class="proof-title">TRUSTED BY ADVANCED HOSTEL OPERATORS IN</span>
+    <div class="proof-logos">
+      <span class="proof-logo">BENGALURU</span>
+      <span class="proof-logo">PUNE</span>
+      <span class="proof-logo">MUMBAI</span>
+      <span class="proof-logo">DELHI NCR</span>
+      <span class="proof-logo">KOTA</span>
+    </div>
+  </div>
+</section>
+
+<!-- Interactive Live App Simulator Section -->
+<section class="simulator-section" id="simulator">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-tag">Interactive App Tour</span>
+      <h2 class="section-title">See EasyPG in Action</h2>
+      <p class="section-description">
+        Interact with the live simulator console below. Toggle the functional tabs to experience the actual flow of our premium Flutter mobile client.
+      </p>
+    </div>
+
+    <div class="simulator-grid">
+      <!-- Simulator Navigation Tabs -->
+      <div class="simulator-controls">
+        <button class="sim-tab-btn active" data-tab="dashboard">
+          <div class="sim-tab-icon">📊</div>
+          <div class="sim-tab-text">
+            <h4>Live Dashboard</h4>
+            <p>Real-time revenue monitoring and liability calculators.</p>
+          </div>
+        </button>
+        
+        <button class="sim-tab-btn" data-tab="tenants">
+          <div class="sim-tab-icon">🎓</div>
+          <div class="sim-tab-text">
+            <h4>Frictionless Tenant Hub</h4>
+            <p>Onboard residents in seconds, pause/resume lifecycles.</p>
+          </div>
+        </button>
+        
+        <button class="sim-tab-btn" data-tab="staff">
+          <div class="sim-tab-icon">🧑‍💼</div>
+          <div class="sim-tab-text">
+            <h4>Staff & Attendance</h4>
+            <p>Visual calendar attendance matrix with advance logs.</p>
+          </div>
+        </button>
+        
+        <button class="sim-tab-btn" data-tab="tickets">
+          <div class="sim-tab-icon">🔧</div>
+          <div class="sim-tab-text">
+            <h4>Maintenance Desk</h4>
+            <p>Resolve structural plumbing and AC tickets instantly.</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- Right Column: Interactive CSS Smartphone Simulator -->
+      <div class="phone-simulator-wrapper">
+        <div class="phone-chassis">
+          <div class="phone-camera-island"></div>
+          <div class="phone-screen">
+            <!-- Simulated App Top Nav Bar -->
+            <div class="sim-app-bar">
+              <div class="sim-app-title-wrapper">
+                <span class="sim-app-property">Elite Residency I</span>
+                <span class="sim-app-subtitle">Active Console</span>
+              </div>
+              <div class="sim-app-switcher-trigger">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </div>
+            </div>
+
+            <!-- TAB 1 CONTENT: DASHBOARD -->
+            <div class="sim-screen-content active" id="sim-content-dashboard">
+              <div class="sim-section-label">Real-Time Metrics</div>
+              <div class="sim-metrics-grid">
+                <div class="sim-metric-card border-indigo">
+                  <span class="sim-card-label">Collected Rent</span>
+                  <span class="sim-card-value text-indigo">₹4,82,000</span>
+                  <span class="sim-card-sub text-green">▲ 92% this month</span>
+                </div>
+                <div class="sim-metric-card border-pink">
+                  <span class="sim-card-label">Pending Rent</span>
+                  <span class="sim-card-value text-pink">₹42,000</span>
+                  <span class="sim-card-sub text-red">8 tenants remaining</span>
+                </div>
+              </div>
+
+              <div class="sim-metric-card border-cyan mt-3">
+                <span class="sim-card-label">Staff Wage Liability</span>
+                <div class="sim-progress-bar-wrapper">
+                  <div class="sim-progress-bar" style="width: 73%;"></div>
+                </div>
+                <div class="sim-progress-info mt-1">
+                  <span class="text-cyan">₹62,000 Paid</span>
+                  <span>₹23,000 Advances Settled</span>
+                </div>
+              </div>
+
+              <div class="sim-occupancy-card mt-3">
+                <div class="sim-occupancy-info">
+                  <div>
+                    <span class="sim-card-label">Bed Occupancy</span>
+                    <span class="sim-card-value">124 / 130</span>
+                  </div>
+                  <span class="sim-occupancy-badge">95.3%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 2 CONTENT: TENANT HUB -->
+            <div class="sim-screen-content" id="sim-content-tenants">
+              <div class="sim-header-row mb-3">
+                <div class="sim-section-label">Tenant Lifecycle</div>
+                <span class="sim-count-tag" id="sim-tenant-count">3 Active</span>
+              </div>
+
+              <!-- Student interactive roster card list -->
+              <div class="sim-roster-list">
+                <div class="sim-roster-item" id="roster-stud-1" data-status="Active">
+                  <div class="sim-avatar">AS</div>
+                  <div class="sim-roster-details">
+                    <span class="sim-roster-name">Aarav Sharma</span>
+                    <span class="sim-roster-room">Room 204B • Double sharing</span>
+                  </div>
+                  <div class="sim-lifecycle-actions">
+                    <span class="status-pill status-active">Active</span>
+                  </div>
+                </div>
+
+                <div class="sim-roster-item" id="roster-stud-2" data-status="Paused">
+                  <div class="sim-avatar bg-amber">KP</div>
+                  <div class="sim-roster-details">
+                    <span class="sim-roster-name">Kabir Patel</span>
+                    <span class="sim-roster-room">Room 102A • Single sharing</span>
+                  </div>
+                  <div class="sim-lifecycle-actions">
+                    <span class="status-pill status-paused">Paused</span>
+                  </div>
+                </div>
+
+                <div class="sim-roster-item" id="roster-stud-3" data-status="Active">
+                  <div class="sim-avatar bg-indigo">NM</div>
+                  <div class="sim-roster-details">
+                    <span class="sim-roster-name">Nisha Mehta</span>
+                    <span class="sim-roster-room">Room 305C • Triple sharing</span>
+                  </div>
+                  <div class="sim-lifecycle-actions">
+                    <span class="status-pill status-active">Active</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sim-interactive-controller mt-3">
+                <p class="sim-controller-tip">💡 Click a student status in simulator to toggle their lifecycle state: Active ⇄ Paused!</p>
+              </div>
+            </div>
+
+            <!-- TAB 3 CONTENT: STAFF SUITE -->
+            <div class="sim-screen-content" id="sim-content-staff">
+              <div class="sim-section-label">Daily Attendance Registry</div>
+              <div class="sim-staff-attendance-box">
+                <div class="sim-staff-profile">
+                  <div class="sim-avatar bg-green">RP</div>
+                  <div>
+                    <h5 class="m-0 text-white">Ramesh Prasad</h5>
+                    <span class="text-muted font-sm">Primary Chef • ₹18,000/mo</span>
+                  </div>
+                </div>
+                
+                <div class="sim-calendar-row mt-2">
+                  <div class="sim-cal-day done">17<span class="cal-status text-green">P</span></div>
+                  <div class="sim-cal-day done">16<span class="cal-status text-green">P</span></div>
+                  <div class="sim-cal-day done">15<span class="cal-status text-orange">H</span></div>
+                  <div class="sim-cal-day done">14<span class="cal-status text-red">A</span></div>
+                  <div class="sim-cal-day active">Today<span class="cal-status font-bold text-indigo">?</span></div>
+                </div>
+
+                <div class="sim-attendance-toggles mt-2">
+                  <button class="sim-att-btn text-green" onclick="alert('Ramesh marked PRESENT!')">Present</button>
+                  <button class="sim-att-btn text-orange" onclick="alert('Ramesh marked HALF-DAY!')">Half-Day</button>
+                  <button class="sim-att-btn text-red" onclick="alert('Ramesh marked ABSENT!')">Absent</button>
+                </div>
+              </div>
+
+              <div class="sim-metric-card border-indigo mt-3">
+                <span class="sim-card-label">Ramesh's Salary Ledger</span>
+                <div class="sim-salary-row">
+                  <div>
+                    <span class="text-muted font-sm">Base Salary</span>
+                    <h5 class="text-white m-0">₹18,000</h5>
+                  </div>
+                  <div>
+                    <span class="text-muted font-sm">Advances issued</span>
+                    <h5 class="text-pink m-0">- ₹4,000</h5>
+                  </div>
+                  <div>
+                    <span class="text-muted font-sm">Due Settlement</span>
+                    <h5 class="text-green m-0">₹14,000</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 4 CONTENT: TICKETS -->
+            <div class="sim-screen-content" id="sim-content-tickets">
+              <div class="sim-header-row mb-3">
+                <div class="sim-section-label">Pending Maintenance Desk</div>
+                <span class="sim-count-tag" id="sim-ticket-count">2 Pending</span>
+              </div>
+
+              <div class="sim-ticket-list" id="ticket-interactive-list">
+                <div class="sim-ticket-item" id="ticket-1">
+                  <div class="sim-ticket-meta">
+                    <span class="sim-ticket-cat bg-red-trans">⚡ Electrical</span>
+                    <span class="sim-ticket-age text-orange">3 Days Pending</span>
+                  </div>
+                  <div class="sim-ticket-title">Room 204 AC Compressor clicking & cutting out</div>
+                  <div class="sim-ticket-actions">
+                    <button class="sim-ticket-resolve-btn" data-id="1">
+                      <span>✓ Resolve Ticket</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sim-ticket-item" id="ticket-2">
+                  <div class="sim-ticket-meta">
+                    <span class="sim-ticket-cat bg-blue-trans">🚰 Plumbing</span>
+                    <span class="sim-ticket-age text-muted">1 Day Pending</span>
+                  </div>
+                  <div class="sim-ticket-title">Bathroom tap leakage on the Ground Floor corridor</div>
+                  <div class="sim-ticket-actions">
+                    <button class="sim-ticket-resolve-btn" data-id="2">
+                      <span>✓ Resolve Ticket</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sim-all-clear-state" id="sim-ticket-all-clear">
+                <div class="clear-checkmark">✓</div>
+                <h5>All Tickets Resolved!</h5>
+                <p>Your property console has zero active maintenance bottlenecks.</p>
+                <button class="btn btn-secondary btn-sm" onclick="resetSimTickets()">Reset Tickets</button>
+              </div>
+            </div>
+
+            <!-- Simulated Flutter Bottom Nav Bar -->
+            <div class="sim-bottom-nav">
+              <div class="sim-nav-btn active" data-tab="dashboard">
+                <span class="sim-nav-icon">📊</span>
+                <span class="sim-nav-label">Home</span>
+              </div>
+              <div class="sim-nav-btn" data-tab="tenants">
+                <span class="sim-nav-icon">🎓</span>
+                <span class="sim-nav-label">Students</span>
+              </div>
+              <div class="sim-nav-btn" data-tab="staff">
+                <span class="sim-nav-icon">🧑‍💼</span>
+                <span class="sim-nav-label">Staff</span>
+              </div>
+              <div class="sim-nav-btn" data-tab="tickets">
+                <span class="sim-nav-icon">🔧</span>
+                <span class="sim-nav-label">Tickets</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Deep Feature Grid -->
+<section class="features-section" id="features">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-tag">Core Specifications</span>
+      <h2 class="section-title">Engineered to Solve Operational Friction</h2>
+      <p class="section-description">
+        Every system module has been designed around extreme fluid rendering, responsive viewport management, and reliable data safeguards.
+      </p>
+    </div>
+
+    <div class="features-grid">
+      <!-- Feature Card 1 -->
+      <div class="glass-card feature-card">
+        <div class="feature-icon bg-indigo-trans">📊</div>
+        <h3 class="feature-card-title">Real-Time Business Intel</h3>
+        <p class="feature-card-text">
+          Track collected vs. pending rent, salary liabilities, and bed allocations dynamically. Beautiful, premium indicators update instantly when properties swap.
+        </p>
+      </div>
+
+      <!-- Feature Card 2 -->
+      <div class="glass-card feature-card">
+        <div class="feature-icon bg-teal-trans">🏢</div>
+        <h3 class="feature-card-title">Multi-Property Swapper</h3>
+        <p class="feature-card-text">
+          Configure multiple PG houses dynamically. A fluid bottom-sheet panel lets managers swipe between properties, reloading all rosters and cash ledgers in under 16ms.
+        </p>
+      </div>
+
+      <!-- Feature Card 3 -->
+      <div class="glass-card feature-card">
+        <div class="feature-icon bg-pink-trans">🎓</div>
+        <h3 class="feature-card-title">Frictionless Resident Onboard</h3>
+        <p class="feature-card-text">
+          We purged traditional paper bloat. No complex Aadhar PDFs or physical contract uploads. Collect core emergency contacts and assign beds dynamically.
+        </p>
+      </div>
+
+      <!-- Feature Card 4 -->
+      <div class="glass-card feature-card">
+        <div class="feature-icon bg-cyan-trans">🧑‍💼</div>
+        <h3 class="feature-card-title">Cash Advance Wizard</h3>
+        <p class="feature-card-text">
+          Log cash advances issued to staff throughout the month. EasyPG automatically computes the remaining settlement dues during payroll runs, stopping double-payouts.
+        </p>
+      </div>
+
+      <!-- Feature Card 5 -->
+      <div class="glass-card feature-card">
+        <div class="feature-icon bg-orange-trans">🔧</div>
+        <h3 class="feature-card-title">Maintenance Ticket Desk</h3>
+        <p class="feature-card-text">
+          Tag facility reports under Electrical, Plumbing, Housekeeping, or Security. Monitor ticket ages and complete fixes with a swift, single-tap resolve checkmark.
+        </p>
+      </div>
+
+      <!-- Feature Card 6 -->
+      <div class="glass-card feature-card">
+        <div class="feature-icon bg-red-trans">🛡️</div>
+        <h3 class="feature-card-title">3.5s Connection Escape Gate</h3>
+        <p class="feature-card-text">
+          Poor cell reception in basements? If connection logs hang for 3.5 seconds, a diagnostics hatch slides down to trigger invalidation, cache re-pull, or safety logouts.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-tag">Flexible Subscriptions</span>
+      <h2 class="section-title">Scale Your PG Operation Profitably</h2>
+      <p class="section-description">
+        Choose a premium console suite tier aligned with your active bed capacity. Save 20% with annual commitments.
+      </p>
+
+      <!-- Billing Toggle -->
+      <div class="pricing-toggle-wrapper">
+        <span class="toggle-label active" id="label-monthly">Billed Monthly</span>
+        <button class="pricing-toggle-btn" id="pricing-toggle" aria-label="Toggle Billing Plan">
+          <span class="toggle-slider"></span>
+        </button>
+        <span class="toggle-label" id="label-yearly">Billed Annually <span class="discount-badge">Save 20%</span></span>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- Pricing Card 1: Lite -->
+      <div class="glass-card pricing-card">
+        <div class="pricing-card-header">
+          <h3 class="tier-title">Lite Console</h3>
+          <p class="tier-desc">Ideal for single-property PG operators starting their digital journey.</p>
+          <div class="tier-price-box">
+            <span class="currency">₹</span>
+            <span class="price-val" id="price-lite">999</span>
+            <span class="period">/month</span>
+          </div>
+        </div>
+        <div class="pricing-divider"></div>
+        <ul class="tier-features">
+          <li>✓ Single PG Property Console</li>
+          <li>✓ Up to 30 Active Beds</li>
+          <li>✓ Frictionless Tenant Roster</li>
+          <li>✓ 16ms Fluid Roster Scrolling</li>
+          <li>✗ Advanced Staff Attendance Calendar</li>
+          <li>✗ Cash Advance Settlement Wizard</li>
+        </ul>
+        <a href="#waitlist" class="btn btn-secondary btn-block">Choose Lite Spot</a>
+      </div>
+
+      <!-- Pricing Card 2: Pro (Highlighted) -->
+      <div class="glass-card pricing-card popular">
+        <div class="card-glow"></div>
+        <div class="popular-badge">MOST POPULAR</div>
+        <div class="pricing-card-header">
+          <h3 class="tier-title">Pro Console</h3>
+          <p class="tier-desc">Engineered for multi-property managers scale-proofing operations.</p>
+          <div class="tier-price-box">
+            <span class="currency">₹</span>
+            <span class="price-val" id="price-pro">2,499</span>
+            <span class="period">/month</span>
+          </div>
+        </div>
+        <div class="pricing-divider"></div>
+        <ul class="tier-features">
+          <li>✓ Unlimited PG Property Switching</li>
+          <li>✓ Up to 150 Active Beds</li>
+          <li>✓ Frictionless Tenant Lifecycle Controller</li>
+          <li>✓ Staff Attendance calendar roster</li>
+          <li>✓ Cash Advance & Payroll Settlement</li>
+          <li>✓ Maintenance Tickets tagger</li>
+          <li>✓ 3.5s Connection Diagnostics Gate</li>
+        </ul>
+        <a href="#waitlist" class="btn btn-primary btn-block btn-glow">Secure Pro Spot</a>
+      </div>
+
+      <!-- Pricing Card 3: Enterprise -->
+      <div class="glass-card pricing-card">
+        <div class="pricing-card-header">
+          <h3 class="tier-title">Enterprise</h3>
+          <p class="tier-desc">Dedicated dashboard setups for massive hostel networks & chains.</p>
+          <div class="tier-price-box">
+            <span class="price-custom">Custom</span>
+            <span class="period">Volume Quote</span>
+          </div>
+        </div>
+        <div class="pricing-divider"></div>
+        <ul class="tier-features">
+          <li>✓ Infinite PG Properties & Beds</li>
+          <li>✓ Custom Supabase DB Integrations</li>
+          <li>✓ Dedicated Slack/WhatsApp Diagnostics</li>
+          <li>✓ Multi-manager Permission Matrix</li>
+          <li>✓ Automated SMS/WhatsApp Rent Reminders</li>
+          <li>✓ Complete SLA Guarantees</li>
+        </ul>
+        <a href="#waitlist" class="btn btn-secondary btn-block">Consult Our Architect</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Frequently Asked Questions -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-tag">Support Desk</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-description">
+        Understand the advanced architectural design principles that fuel EasyPG.
+      </p>
+    </div>
+
+    <div class="faq-accordion-wrapper">
+      <!-- FAQ item 1 -->
+      <div class="glass-card faq-item">
+        <button class="faq-trigger">
+          <span class="faq-question">What happened to the traditional tenant document uploads like Aadhar PDFs?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-response">
+          <p>
+            We discovered that requiring physical paper or large Aadhar PDF uploads inside property management applications creates massive user friction and offline synchronization bottlenecks. EasyPG has completely simplified the onboarding process: operators enter core biodata and emergency contacts within a single screen, allocating beds in seconds. Official verifications are handled externally, maintaining an agile database structure.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ item 2 -->
+      <div class="glass-card faq-item">
+        <button class="faq-trigger">
+          <span class="faq-question">How does the 3.5-second Connection Escape Gate work?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-response">
+          <p>
+            If poor cellular coverage delays property fetching queries past 3.5 seconds, EasyPG triggers a failure gate overlay. This keeps managers in control by offering clear diagnostic choices: trigger a clean re-pull of cached data, or log out securely to reset local offline JWT states. Users are never left staring at an infinite loading spinner.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ item 3 -->
+      <div class="glass-card faq-item">
+        <button class="faq-trigger">
+          <span class="faq-question">How does the Cash Advance Settlement Ledger stop payment errors?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-response">
+          <p>
+            Managers often issue mid-month cash advances to team members, which can lead to double-paying or manual tracking errors at the end of the month. The EasyPG Operational Staff Suite lets you log staff advances directly. When calculating monthly payouts, the system aggregates all advances and automatically computes the final net salary payout due, securing financial integrity.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ item 4 -->
+      <div class="glass-card faq-item">
+        <button class="faq-trigger">
+          <span class="faq-question">Can I swipe and swap between multiple PG buildings?</span>
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-response">
+          <p>
+            Absolutely. The Dynamic Property Switcher loads active properties via a fluid bottom-sheet panel. Swapping properties immediately invalidates the current cache and mounts the target property's analytics, student profiles, attendance matrices, and maintenance tickets in under 16ms.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Final Call-to-Action Section -->
+<section class="cta-bottom-section" id="waitlist">
+  <div class="container">
+    <div class="glass-card cta-banner">
+      <div class="cta-grid">
+        <div class="cta-text">
+          <h2 class="text-gradient">Ready to Revolutionize Your PG?</h2>
+          <p>
+            Stop wrestling with outdated spreadsheets and disjointed chat logs. Take control of your student hubs, track team performance, and automate cash calculations with EasyPG.
+          </p>
+          <div class="cta-stats mt-4">
+            <div class="stat-badge">✓ 100% Offline Resilience</div>
+            <div class="stat-badge">✓ Zero Contract Friction</div>
+            <div class="stat-badge">✓ Interactive Diagnostics</div>
+          </div>
+        </div>
+        <div class="cta-action">
+          <a href="#hero" class="btn btn-primary btn-lg btn-glow scroll-trigger">Secure Early Access Slots</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

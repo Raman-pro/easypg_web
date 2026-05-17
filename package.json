@@ -1,0 +1,24 @@
+{
+  "name": "easypg-landing",
+  "version": "1.0.0",
+  "description": "Premium landing page for EasyPG property management system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  },
+  "keywords": [
+    "easypg",
+    "pg",
+    "hostel",
+    "property-management",
+    "express",
+    "ejs"
+  ],
+  "author": "EasyPG Team",
+  "license": "ISC"
+}
